@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Andrew Murillo | CAD Portfolio</title>
+<meta name="claude:search" content="A one-page CAD design portfolio. It shows part models, assemblies and drawings made in Autodesk Inventor and AutoCAD as image cards with short descriptions, filterable by software, plus an about section and an email contact. Light blueprint-paper look with a faint grid, bold condensed headings and a dark mode. Other names: engineering design portfolio, student CAD projects page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#EEF2F5;--card:#FFFFFF;--ink:#17242F;--muted:#55656F;--line:#B9C4CC;--grid:rgba(23,36,47,.06);--accent:#0B7A8A;--vp:#29303D;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#10181E;--card:#17222A;--ink:#E4ECF0;--muted:#93A4AE;--line:#34444E;--grid:rgba(228,236,240,.05);--accent:#4CC2D2}
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:1;margin:0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;gap:16px;flex-wrap:wrap}
+.brand{font:800 1.4rem "Big Shoulders Display","Arial Narrow",sans-serif;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:20px}
+nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{border-bottom-color:var(--accent)}
+.hero{display:grid;gap:28px;grid-template-columns:1fr;align-items:center;padding:36px 0 56px}
+.hero h1{font-size:clamp(3.4rem,12vw,7rem);letter-spacing:-.01em}
+.hero p{max-width:34ch;color:var(--muted);font-size:1.15rem;margin:18px 0 0}
+.sheet{border:2px solid var(--ink);background:var(--card);padding:10px;border-radius:6px}
+.sheet img{display:block;width:100%;height:auto;border-radius:2px}
+section{padding:40px 0}
+h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:24px}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card{background:var(--card);border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.figs{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr);aspect-ratio:2/1;overflow:hidden;background:var(--vp);border-bottom:1.5px solid var(--ink)}
+.figs.one{grid-template-columns:1fr}
+.figs img{width:100%;height:100%;object-fit:contain;display:block;min-width:0}
+.figs img+img{border-left:1px solid var(--line)}
+.card .body{padding:16px 16px 4px;flex:1}
+.card h3{font-size:1.8rem;margin-bottom:8px}
+.card p{margin:0 0 14px;color:var(--muted);font-size:1rem}
+dl{display:grid;grid-template-columns:repeat(3,1fr);margin:0;border-top:1.5px solid var(--ink)}
+dl div{padding:8px 12px;border-right:1px solid var(--line);min-width:0}
+dl div:last-child{border-right:0}
+dt{font-size:.8rem;color:var(--muted)}
+dd{margin:0;font-weight:600;font-size:.95rem;overflow-wrap:anywhere}
+.filters{display:flex;gap:8px;margin:0 0 20px;flex-wrap:wrap}
+.filters button{font:600 1rem "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--ink);border-radius:6px;padding:6px 16px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.filters button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.card[hidden]{display:none}
+.about{max-width:60ch}
+.about p{margin:0 0 14px}
+footer{padding:40px 0 56px;border-top:1.5px solid var(--ink);margin-top:24px}
+footer p{margin:0 0 6px}
+@media (min-width:820px){.hero{grid-template-columns:1.1fr 1fr;gap:48px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Andrew Murillo</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Designs</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Andrew Murillo</h1>
+        <p>Part models, assemblies and drawings made in Autodesk Inventor and AutoCAD.</p>
+      </div>
+      <div class="sheet">
+        <img src="final-exam-am-ipt.jpg" alt="Inventor model of the final exam part: an aluminum bracket with a gusseted upright, a cross-drilled lug and a base plate with a counterbored hole">
+      </div>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Designs</h2>
+      <div class="filters" role="group" aria-label="Filter by software">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="Inventor" aria-pressed="false">Inventor</button>
+        <button type="button" data-filter="AutoCAD" aria-pressed="false">AutoCAD</button>
+      </div>
+      <div class="grid">
+
+        <article class="card" data-software="Inventor">
+          <div class="figs">
+            <img src="final-exam-am-ipt.jpg" alt="Final exam part, shaded model">
+            <img src="final-exam-am-idw.png" alt="Final exam drawing with front, top, side and isometric views">
+          </div>
+          <div class="body">
+            <h3>Final exam part</h3>
+            <p>A bracket with a flat base plate, a counterbored mounting hole, a gusseted upright and a cross-drilled lug. The drawing shows it in four views with dimensions.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>Inventor part and drawing</dd></div><div><dt>Material</dt><dd>Aluminum 6061</dd></div><div><dt>Units</dt><dd>Inches</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="Inventor">
+          <div class="figs">
+            <img src="wheel-model.jpg" alt="Wheel assembly, shaded model: a black wheel in a bracket on a base plate with four bolts">
+            <img src="wheel-drawing.png" alt="Wheel assembly drawing with top, front and right views, an isometric view with numbered balloons, and a parts list">
+          </div>
+          <div class="body">
+            <h3>Wheel assembly</h3>
+            <p>A caster built from a base plate, bracket, axle and wheel, held to the base with ISO 4017 M8 x 16 bolts. The drawing shows top, front and right views plus a numbered isometric view with a parts list.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>Inventor assembly and drawing</dd></div><div><dt>Fasteners</dt><dd>ISO 4017 M8 x 16</dd></div><div><dt>Units</dt><dd>Millimeters</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="Inventor">
+          <div class="figs one">
+            <img src="crank-wide.jpg" alt="Crank slider assembly: a thin crank arm connected to a cylindrical slider">
+          </div>
+          <div class="body">
+            <h3>Crank slider</h3>
+            <p>A tutorial assembly with a base, crank, rod and slider, joined with a standard 1/2 x 1/2 in pin from the Inventor Content Center.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>Inventor assembly</dd></div><div><dt>Parts</dt><dd>4 plus a pin</dd></div><div><dt>Units</dt><dd>Inches</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="Inventor">
+          <div class="figs one">
+            <img src="exercise-wide.jpg" alt="Block with angled channels along both sides and a raised pad carrying a square drilled post">
+          </div>
+          <div class="body">
+            <h3>Exercise 2020-10</h3>
+            <p>A single part: a block with angled channels along both sides and a raised pad that carries a square post with a drilled hole.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>Inventor part</dd></div><div><dt>Material</dt><dd>Aluminum 6061</dd></div><div><dt>Units</dt><dd>Inches</dd></div></dl>
+        </article>
+
+
+        <article class="card" data-software="AutoCAD">
+          <div class="figs one">
+            <img src="shot-final.jpg" alt="Frame assembly: green, magenta and red frame members arranged around a cyan disc">
+          </div>
+          <div class="body">
+            <h3>Frame assembly</h3>
+            <p>A 3D assembly of frame members arranged around a central disc, with each part in its own color.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>AutoCAD 3D model</dd></div><div><dt>Work</dt><dd>Final</dd></div><div><dt>View</dt><dd>Shaded 3D</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="AutoCAD">
+          <div class="figs one">
+            <img src="shot-assignment-60.jpg" alt="Wheel assembly: a purple wheel on a pink bracket and a green base plate">
+          </div>
+          <div class="body">
+            <h3>Wheel assembly in 3D</h3>
+            <p>The wheel, bracket and base plate modeled as a 3D assembly, with each part in its own color.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>AutoCAD 3D model</dd></div><div><dt>Work</dt><dd>Assignment 60</dd></div><div><dt>View</dt><dd>Shaded 3D</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="AutoCAD">
+          <div class="figs one">
+            <img src="shot-assignment-61.jpg" alt="Cyan building walls with internal partitions, red door panels and green window panels">
+          </div>
+          <div class="body">
+            <h3>Building layout</h3>
+            <p>A 3D model of a building's walls with internal partitions, red door panels and green window panels.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>AutoCAD 3D model</dd></div><div><dt>Work</dt><dd>Assignment 61</dd></div><div><dt>View</dt><dd>Shaded 3D</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="AutoCAD">
+          <div class="figs one">
+            <img src="shot-midterm-1.jpg" alt="Blue lug bracket: a two-footed base with a raised lug that has a large round hole">
+          </div>
+          <div class="body">
+            <h3>Lug bracket</h3>
+            <p>A solid with a two-footed base and mounting holes, topped by a raised lug with a large round hole.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>AutoCAD 3D model</dd></div><div><dt>Work</dt><dd>Midterm 1</dd></div><div><dt>View</dt><dd>Shaded 3D</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="AutoCAD">
+          <div class="figs one">
+            <img src="shot-midterm-2.jpg" alt="Lavender block with a slot across the top, a counterbored hole on the sloped face and a U-shaped notch cut through the bottom">
+          </div>
+          <div class="body">
+            <h3>Slotted block</h3>
+            <p>A solid block with a slot across the top, a counterbored hole on the sloped face and a U-shaped notch cut through the bottom.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>AutoCAD 3D model</dd></div><div><dt>Work</dt><dd>Midterm 2</dd></div><div><dt>View</dt><dd>Shaded 3D</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="AutoCAD">
+          <div class="figs one">
+            <img src="shot-midterm-3.jpg" alt="Green gusseted bracket on small mounting feet with holes in the top face">
+          </div>
+          <div class="body">
+            <h3>Gusseted bracket</h3>
+            <p>A bracket with sloped sides on small mounting feet, with holes through the raised top.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>AutoCAD 3D model</dd></div><div><dt>Work</dt><dd>Midterm 3</dd></div><div><dt>View</dt><dd>Shaded 3D</dd></div></dl>
+        </article>
+
+        <article class="card" data-software="AutoCAD">
+          <div class="figs one">
+            <img src="shot-quiz.jpg" alt="See-through 3D post with a hollow center on a square base plate with mounting holes">
+          </div>
+          <div class="body">
+            <h3>Flanged post</h3>
+            <p>A see-through 3D post with a hollow center and a small side hole, on a square base plate with mounting holes.</p>
+          </div>
+          <dl><div><dt>Software</dt><dd>AutoCAD 3D model</dd></div><div><dt>Work</dt><dd>Quiz</dd></div><div><dt>View</dt><dd>Shaded 3D</dd></div></dl>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <h2>About</h2>
+      <p>I work part-time as an attendant in the toolroom at El Camino College.</p>
+      <p>I enjoy the technical side of CADD, and I like being able to take a drawing and machine it myself on a manual mill, a lathe or a CNC mill.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a href="mailto:Murillo.0.Drew@gmail.com">Murillo.0.Drew@gmail.com</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('.card[data-software]');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-filter');
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    cards.forEach(function(c){c.hidden=(f!=='all'&&c.getAttribute('data-software')!==f)});
+  })});
+})();
+</script>
+</body>
+</html>
