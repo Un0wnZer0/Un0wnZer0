@@ -48,6 +48,3 @@ The site has 11 designs. Buttons at the top of the list filter them by software.
 
 Download the repository and open `index.html` in a web browser. No build step or installation is needed.
 
-## Contact
-
-My email address is in the Contact section at the bottom of the website.
