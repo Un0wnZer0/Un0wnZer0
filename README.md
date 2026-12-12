@@ -2,11 +2,9 @@
 
 A one-page website showing the CAD designs I have made in Autodesk Inventor and AutoCAD: part models, assemblies and drawings.
 
-**Live site:** https://Un0wnZer0.github.io
-
 ## About me
 
-I work part-time as an attendant in the toolroom at El Camino College. I enjoy the technical side of CADD, and I like being able to take a drawing and machine it myself on a manual mill, a lathe or a CNC mill.
+I work part-time as an attendant in the toolroom at a Community College. I enjoy the technical side of CADD, and I like being able to take a drawing and machine it myself on a manual mill, a lathe or a CNC mill.
 
 ## What is in the portfolio
 
